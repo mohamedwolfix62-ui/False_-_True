@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>False & True</title>
+    <style>
+        body{
+    background: linear-gradient(rgb(34, 26, 145), white);
+    height: 100vh;
+    text-align: center;
+}
+header p{
+    color: white;
+}
+.container .hr1{
+    opacity: 0.25;
+}
+#kurs1{
+    display: none;
+}
+.end{
+    color: rgb(26, 11, 116);
+    font-size: large;
+}
+#kurs1 a{
+    text-decoration: none;
+    color: black;
+    border: 1px black solid;
+    border-radius: 30%;
+    padding: 3px;
+    background-color: aqua;
+}
+#kurs1 a:hover{
+    font-size: x-large;
+}
+    </style>
+    <script>
+        function checkCode(){
+    const correctCode = "free_2026"
+    const input = document.getElementById("codeInput").value;
+    const site = document.getElementById("kurs1");
+    const error = document.getElementById("error");
+
+    if(input == correctCode){
+        site.style.display = "block";
+        error.textContent = "" ;
+    } else {
+        error.textContent = "الكود غلط راجعه كده" ;
+    }
+
+}
+
+    // لو غيرت الكود
+    input.addEventListener("input", function() {
+        if (input.value !== correctCode){
+            kurs1.style.display ="none";
+            error.textContent = "";
+        }
+    });
+
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <p>اهلاً بيك عزيز المتعلم في منصتنا</p>
+            <h1>False & True</h1>
+        </header>
+        <hr class="hr1">
+        <h3>أدخل الكود</h3>
+        <input type="text" id="codeInput" placeholder="أدخل الكود هنا">
+        <br><br><button onclick="checkCode()">تحقق</button>
+        <p id="error" style="color: red;"></p>
+        <div id="kurs1">
+            <hr class="hr1">
+            <h3>الكورس بتاعك هنا</h3>
+            <a href="https://dawwie.net/ar/form/course-survey?status=pre&destination=/OnlineTRaining/ar/story.html">الدخول للكورس</a>
+        </div>
+        <hr class="hr1">
+        <p class="end">عـافـر انت قـدها</p>
+    </div>
+</body>
+</html>
